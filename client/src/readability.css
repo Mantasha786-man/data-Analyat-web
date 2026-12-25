@@ -1,0 +1,57 @@
+/* Slightly larger baseline sizes across the interface while preserving the layout. */
+.top-links a, .login-link, .dashboard-link { font-size: 14px; }
+.search-box input { font-size: 14px; }
+.side-label { font-size: 11px; }
+.side-link, .tech-trigger { font-size: 14px; }
+.tech-children a { font-size: 12.5px; }
+.sidebar-empty { font-size: 12.5px; }
+.side-help strong { font-size: 12px; }
+.side-help > span, .side-help a { font-size: 11px; }
+.brand small { font-size: 9px; }
+.status-pill { font-size: 10px; }
+.welcome-date { font-size: 12px; }
+.hero-eyebrow, .eyebrow { font-size: 11px; }
+.hero-copy > p { font-size: 14px; }
+.hero-trust { font-size: 11px; }
+.text-button { font-size: 13px; }
+.section-heading h2 { font-size: 23px; }
+.section-heading p { font-size: 13px; }
+.technology-card h3 { font-size: 16px; }
+.technology-card > p { font-size: 12px; }
+.technology-card-foot { font-size: 11px; }
+.step-card h3 { font-size: 14px; }
+.step-card p { font-size: 12px; }
+.stats-row > div > span { font-size: 10px; }
+.stats-note b { font-size: 12px; }
+.stats-note small { font-size: 11px; }
+.subpage h1 { font-size: 42px; }
+.lead { font-size: 15px; }
+.contact-form label, .auth-panel label { font-size: 13px; }
+.contact-form input, .contact-form textarea, .auth-panel input { font-size: 14px; }
+.auth-panel > p, .auth-switch { font-size: 13px; }
+.metric-card small { font-size: 11px; }
+.notice-card, .resource-card p, .dash-section p { font-size: 12px; }
+.resource-card h3 { font-size: 14px; }
+.resource-meta span, .resource-toolbar, .breadcrumb { font-size: 11px; }
+.admin-form label, .admin-resource-controls > label, .admin-resource-form > label,
+.admin-action-row > label, .admin-topic-select { font-size: 12px; }
+.admin-form input, .admin-resource-controls select, .admin-resource-form input,
+.admin-resource-form textarea, .admin-resource-form select, .admin-topic-select select { font-size: 13px; }
+.rich-editor-label { font-size: 12px; }
+.rich-toolbar button { font-size: 11px; }
+.rich-editable { font-size: 14px; }
+.admin-category-list b, .inbox-card > p { font-size: 13px; }
+.admin-category-list small, .inbox-card > small, .student-list article small { font-size: 11px; }
+.student-list article b { font-size: 13px; }
+.form-success, .form-error, .admin-message { font-size: 12px; }
+
+@media (max-width: 760px) {
+  .side-link, .tech-trigger { font-size: 13px; }
+  .tech-children a { font-size: 12px; }
+  .hero-copy > p { font-size: 13px; }
+  .section-heading p { font-size: 12px; }
+  .technology-card h3 { font-size: 14px; }
+  .technology-card > p { font-size: 11px; }
+  .subpage h1 { font-size: 34px; }
+  .lead { font-size: 13px; }
+}
